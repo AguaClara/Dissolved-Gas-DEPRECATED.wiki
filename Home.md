@@ -1,6 +1,10 @@
-Excess dissolved air in a water treatment plant’s influent water decreases the functionality of the plant's filters and sedimentation tanks. The Dissolved Gas subteam began its first semester in Fall 2018 with the goal to design a gravity-powered apparatus that extracts this excess gas from influent water prior to entry into the treatment plant, using a fluidized bed. The subteam gathered literature, developed a design, and fabricated a small-scale prototype reactor and an accompanying system. 
+Excess dissolved air in influent water inhibits the performance of drinking water treatment plants. Bubbles that form within the plant can carry flocs out of the sedimentation tank; air also clogs the pores between sand grains in the stacked rapid sand filters, reducing said filters’ runtime.
 
-Currently, the subteam is working to finalize the system's set-up and to iterate improvements to work towards a prototype that may be scaled up for application in an AguaClara plant.
+The subteam aims to develop a gravity-powered reactor that strips influent water of excess dissolved gas before entry into a treatment plant.
+
+The subteam intends to test the use of a fluidized bed reactor installed prior to the treatment plant’s entrance to catalyze bubble formation. A liquid-gas separator would be installed downstream from this reactor, allowing bubbles to escape the system. The subteam gathered literature, developed a design, and fabricated a small-scale prototype reactor and an accompanying system. 
+
+Currently, the subteam is working to finalize the system's set-up and to begin experimentation to evaluate the efficacy of this method. The subteam intends to iterate improvements to work towards a prototype that may be scaled up for application in an AguaClara plant.
 
 ## Team
 
