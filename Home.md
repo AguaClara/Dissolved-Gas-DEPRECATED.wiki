@@ -8,7 +8,7 @@ Currently, the subteam is working to finalize the system's set-up and to begin e
 
 ## Team
 
-### Research Advisor
+### Research Advisor | Fall 2018 and Spring 2019
 Jonathan Harris (jdh345@cornell.edu)
 
 ### Spring 2019 Members
